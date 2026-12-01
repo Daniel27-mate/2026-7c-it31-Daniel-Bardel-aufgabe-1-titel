@@ -1,0 +1,1 @@
+ALTER TABLE `items` ADD `rating` integer DEFAULT 3 NOT NULL;

@@ -8,6 +8,13 @@
       "when": 1792430425788,
       "tag": "0000_confused_luckman",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796109050291,
+      "tag": "0001_productive_master_chief",
+      "breakpoints": true
     }
   ]
 }
