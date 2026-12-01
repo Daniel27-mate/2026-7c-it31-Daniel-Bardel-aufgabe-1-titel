@@ -3,10 +3,11 @@ import { serve } from '@hono/node-server'
 import { serveStatic } from '@hono/node-server/serve-static'
 import type { Item } from '../shared/schemas'
 import { createApp } from './app'
-import { createMemoryStore } from './store'
+import { openDb } from './db'
+import { createSqliteStore } from './store.sqlite'
 
 const seed = JSON.parse(readFileSync('data/seed.json', 'utf-8')) as Item[]
-const store = createMemoryStore(seed) // Aufgabe 4: durch SqliteStore ersetzen
+const store = await createSqliteStore(await openDb(), seed)
 
 const app = createApp(store)
 
